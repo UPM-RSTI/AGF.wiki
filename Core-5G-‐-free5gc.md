@@ -1,1 +1,1 @@
-5G network core installation and configuration - **open5gs**
+5G network core installation and configuration - **free5gc**
