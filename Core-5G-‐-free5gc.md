@@ -1,0 +1,1 @@
+5G network core installation and configuration - **open5gs**
