@@ -1,0 +1,1 @@
+Specific configuration for **Open5gs **5G network core
