@@ -1,6 +1,6 @@
 Specific configuration for **Open5gs **5G network core
 
-# *1. Configure Open5gs*
+# 1. Configure Open5gs
 
 **Configure the AMF (amf.yaml) with the PLMN required. Additionally, it is important to change the IP address indicating the location of the NF, as well as adapt the sd to the one used in the connector.**
 
@@ -54,9 +54,9 @@ sudo ip tuntap add name ogstun mode tun
 sudo ip addr add 10.46.0.1/16 dev ogstun 
 sudo ip addr add 2001:db8:cafe::1/48 dev ogstun 
 sudo ip link set ogstun up
+```
 
-
-# *2.Configure AGF*
+# 2.Configure AGF
 
 **Add the IPs of the figure to the network interfaces (previously created to interconnect both machines). In othe example the addresses are:**
 
