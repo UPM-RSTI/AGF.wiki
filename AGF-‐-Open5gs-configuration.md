@@ -46,6 +46,7 @@ sudo sysctl -w net.ipv6.conf.all.forwarding=1
 sudo iptables -t nat -A POSTROUTING -s 10.46.0.0/16 ! -o ogstun -j MASQUERADE
 sudo ip6tables -t nat -A POSTROUTING -s 2001:db8:cafe::/48 ! -o ogstun -j MASQUERADE
 ```
+**Note that this commands are temporary. It might  be useful to wrap them into a shell script that runs at the boot of the machine**
 
 **Create the TUN.**
 
@@ -58,13 +59,15 @@ sudo ip link set ogstun up
 
 # 2.Configure AGF
 
-**Add the IPs of the figure to the network interfaces (previously created to interconnect both machines). In othe example the addresses are:**
+**Add the IPs of the figure to the network interfaces (previously created to interconnect both machines). It can be done both with ifconfig or ip address, if one is not installed. In other example the addresses are:**
 
 ```
 sudo ifconfig enp0s8 10.45.0.4 netmask 255.255.255.0 up
+sudo ip addr add 10.45.0.4/24 dev enp0s8
 ```
 ```
 sudo ifconfig enp0s9 192.168.61.3 netmask 255.255.255.0 up
+sudo ip addr add 192.168.61.3/24 dev enp0s9
 ```
 
 **Modify the config.yaml file to match the network configuration (the example IP addresses are already written in the config file, so in this case, IP addresses can be matched with the ones shown in the figure).**
@@ -120,3 +123,4 @@ sudo ifconfig enp0s9 192.168.61.3 netmask 255.255.255.0 up
   # Number of UEs to use in traffic mode
   ue_number: 1
 ```
+
