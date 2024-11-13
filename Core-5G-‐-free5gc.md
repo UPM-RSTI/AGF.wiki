@@ -34,6 +34,11 @@ sudo make install
 ```
 sudo make uninstall
 ```
+In case of encountering problems when trying to uninstall, just remove the directory and install again
+```
+rm -rf gtp5g-0.8.10/
+```
+ 
 
 # Installation of Docker Engine and Docker Compose
 
