@@ -70,10 +70,18 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 
 https://github.com/free5gc/free5gc-compose
 
-- Clone free5gc-compose repo
+- Clone free5gc-compose repo. It has been tested with release v3.4.2. For further versions it may be needed to update the gpt5g library or other requirements. See https://free5gc.org/ for detailed information about different releases.
+
+https://github.com/free5gc/free5gc-compose/tree/v3.4.2
 
 ```
-git clone https://github.com/free5gc/free5gc-compose.git
+git clone https://github.com/free5gc/free5gc-compose.git --branch v3.4.2
+```
+It can be also cloned the latest version and navigate between releases:
+ 
+```
+git clone https://github.com/free5gc/free5gc-compose.git 
+git checkout --branch v3.4.2
 ```
 
 - Run free5gc with docker compose
