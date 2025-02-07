@@ -46,7 +46,7 @@ Specific configuration for **free5gc **5G network core
       staticPools:
         - cidr: 60.60.0.0/24
 ```
-**Register the subscriber information through the WebUI. In a web browser, access the VM of the Free5gc in the web dashboard (http://:5000). - user: admin - pass: free5gc. Add a new subscriber without modifyng any parameter. It might be needed to fik the static ipv4 address in the DNN configuration if the CIDR ahs been changed.**
+**Register the subscriber information through the WebUI. In a web browser, access the VM of the Free5gc in the web dashboard (http://:5000). - user: admin - pass: free5gc. Add a new subscriber without modifyng any parameter. It might be needed to fix the static ipv4 address in the DNN configuration if the CIDR ahs been changed.**
 
 **Add the Network interfaces to the Free5gc VM and the IPtables rules**
 **Add the IP needed to the network interface created to connect the Free5gc machine with the STGUTG machine (in the example, enp0s8) It can be donde both with ifconfig or ip .
